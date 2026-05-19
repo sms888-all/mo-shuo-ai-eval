@@ -117,6 +117,7 @@ mo-shuo-ai-eval/
 ## Mo说AI 跨平台
 
 - 📚 **知乎深度版**：[国产 AI 实测排名：5 款主力模型跑 5 道职场题，结果出乎意料](https://zhuanlan.zhihu.com/p/2039739431670830783)
+- 📮 **公众号长版**：[开张第一篇 · 国产5大AI实测：5款主力跑5道职场题，结果有点意外](https://mp.weixin.qq.com/s/eLjRq8k0qnKBC6iHGNrZbg)
 - 📷 **小红书图文版**：搜 [@Mo说AI](https://www.xiaohongshu.com)
 - 💬 **即刻动态**：@Mo说AI（待发布）
 
